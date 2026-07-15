@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ COMPANY</title>
+</head>
+<body>
+    <header>
+        <h2> XYZ COMPANY'S FEEDBACK FORM</h2>
+    </header>
+    <form>
+        <h4>Enter Details</h4>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name"><br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="example@example.com" required><br><br>
+
+<label for ="password">Password:</label>
+<input type="password" id="password" name="password" placeholder="Enter your password" required maxlength="10"><br><br>
+
+<label for="general">Feedback Category:</label>
+<select id="feedback-category" name="feedback-category">
+<option value="general">General Feedback</option>
+<option value="bug">Report a Bug</option>
+<option value="feature">Feature Request</option>
+</select><br><br>
+
+<fieldset>
+<legend>Preferred Contact Method</legend>
+<label for="email-contact">
+<input type="radio" id="email-contact" name="email-contact" value="email-contact" checked> Email
+</label>
+<label for="phone-contact">
+<input type="radio" id="phone-contact" name="phone-contact" value="phone-contact"> Phone Number
+</label>
+</fieldset><br><br>
+
+<fieldset>
+<legend>Interests</legend>
+<label for ="newsletter">
+<input type="checkbox" id="newsletter" name="newsletter" value="newsletter" checked> Newsletter
+</label>
+<label for="product-updates">
+<input type="checkbox" id="product-updates" name="product-updates" value="product-updates"> Product product-updates
+</label>
+<label for ="upcoming-products">
+<input type="checkbox" id="upcoming-products" name="upcoming-products" value="upcoming-products"> Upcoming Products
+</label>
+</fieldset><br><br>
+
+<fieldset>
+<label for="comments">Comments:</label>
+<input type="textarea" id="comments" name="comments" value="Please leave a comment"><br><br>    <input type="submit" value="Submit">
+</fieldset>
+</form>
+</body>
+</html>
